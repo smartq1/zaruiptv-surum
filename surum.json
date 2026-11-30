@@ -1,7 +1,7 @@
 {
-  "surumKodu": 93,
-  "surumAdi": "2.91",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.91/ZaruIPTV.apk",
-  "notlar": "Bu haftanin trendi (TMDB Top 10), oyuncu detayinda Listende yok rozeti, canli indirme bildirimi ve DLNA/Cast iyilestirmeleri.",
+  "surumKodu": 94,
+  "surumAdi": "2.92",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.92/ZaruIPTV.apk",
+  "notlar": "Oyuncu detayinda film ve dizi eslestirmesi duzeltildi (Listende yok rozeti artik dogru calisiyor).",
   "zorunlu": false
 }
