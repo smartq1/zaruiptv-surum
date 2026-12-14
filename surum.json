@@ -1,7 +1,7 @@
 {
-  "surumKodu": 95,
-  "surumAdi": "2.93",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.93/ZaruIPTV-2.93.apk",
-  "notlar": "Günün maçları: ana sayfada ülke ve lig filtreleri (yalnızca bugün maçı olan ligler), Ayarlarda ülke seçimi ve Diğer ülkeler bölümü (ESPN'den lig ekleme).",
+  "surumKodu": 96,
+  "surumAdi": "2.94",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.94/ZaruIPTV-2.94.apk",
+  "notlar": "Günün maçları: ana sayfada Tümü varsayılan; seçili liglerin bugün maçı olan ülke ve ligleri tek seçimle filtrelenir. Ayarlarda ülke seçimi ve Diğer ülkeler bölümü.",
   "zorunlu": false
 }
