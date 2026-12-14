@@ -1,7 +1,7 @@
 {
-  "surumKodu": 96,
-  "surumAdi": "2.94",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.94/ZaruIPTV-2.94.apk",
-  "notlar": "Günün maçları: ana sayfada Tümü varsayılan; seçili liglerin bugün maçı olan ülke ve ligleri tek seçimle filtrelenir. Ayarlarda ülke seçimi ve Diğer ülkeler bölümü.",
+  "surumKodu": 97,
+  "surumAdi": "2.95",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.95/ZaruIPTV-2.95.apk",
+  "notlar": "Giriş ekranı yeni tasarım: koyu poster arka planı, Zaru logosu ve YouTube tarzı düğmeler. Hakkında ve Demo sayfaları aynı görünümde. Açılışta yeni sürüm varsa güncelleme penceresi çıkar.",
   "zorunlu": false
 }
