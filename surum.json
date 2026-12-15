@@ -1,7 +1,7 @@
 {
-  "surumKodu": 102,
-  "surumAdi": "3.00",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.00/ZaruIPTV-3.00.apk",
-  "notlar": "Başlayalım artık 4 adım: hesap, profil, Günün maçları, film/dizi türleri. Seçtiğin türler Senin için önerilerinde raf olarak görünür.",
+  "surumKodu": 103,
+  "surumAdi": "3.01",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.01/ZaruIPTV-3.01.apk",
+  "notlar": "Liste yenileme altta küçük ilerleme çubuğuyla görünür. Başlayalım 4/4 tür çipleri; seçtiğin türler arka planda TMDB'den hazırlanır. Puanlar TMDB'den alınır.",
   "zorunlu": false
 }
