@@ -1,7 +1,7 @@
 {
-  "surumKodu": 101,
-  "surumAdi": "2.99",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.99/ZaruIPTV-2.99.apk",
-  "notlar": "Yeni Başlayalım akışı (1/3 hesap, 2/3 profil, 3/3 Senin için), Ayarlar'da Senin için tercihleri, Tümünü sil'de profil sorusu, Demodan çık düğmesi.",
+  "surumKodu": 102,
+  "surumAdi": "3.00",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.00/ZaruIPTV-3.00.apk",
+  "notlar": "Başlayalım artık 4 adım: hesap, profil, Günün maçları, film/dizi türleri. Seçtiğin türler Senin için önerilerinde raf olarak görünür.",
   "zorunlu": false
 }
