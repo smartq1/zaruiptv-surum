@@ -1,7 +1,7 @@
 {
-  "surumKodu": 100,
-  "surumAdi": "2.98",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.98/ZaruIPTV-2.98.apk",
-  "notlar": "Ayarlar › Hakkında'da Sürüm satırına dokununca sürüm notları açılır; her sürümün notu ayrı kutuda gösterilir.",
+  "surumKodu": 101,
+  "surumAdi": "2.99",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.99/ZaruIPTV-2.99.apk",
+  "notlar": "Yeni Başlayalım akışı (1/3 hesap, 2/3 profil, 3/3 Senin için), Ayarlar'da Senin için tercihleri, Tümünü sil'de profil sorusu, Demodan çık düğmesi.",
   "zorunlu": false
 }
