@@ -1,7 +1,7 @@
 {
-  "surumKodu": 98,
-  "surumAdi": "2.96",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.96/ZaruIPTV-2.96.apk",
-  "notlar": "Hakkında sayfasına Sürüm notları listesi eklendi. Giriş ekranı yeni tasarım (koyu poster arka planı, Zaru logosu, YouTube tarzı düğmeler). Açılışta yeni sürüm varsa güncelleme penceresi çıkar.",
+  "surumKodu": 99,
+  "surumAdi": "2.97",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.97/ZaruIPTV-2.97.apk",
+  "notlar": "Sürüm notları artık Ayarlar › Hakkında bölümünde de var. Telefonda yasal metinler tek alt panel olarak açılır.",
   "zorunlu": false
 }
