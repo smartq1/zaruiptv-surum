@@ -1,7 +1,7 @@
 {
-  "surumKodu": 99,
-  "surumAdi": "2.97",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.97/ZaruIPTV-2.97.apk",
-  "notlar": "Sürüm notları artık Ayarlar › Hakkında bölümünde de var. Telefonda yasal metinler tek alt panel olarak açılır.",
+  "surumKodu": 100,
+  "surumAdi": "2.98",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v2.98/ZaruIPTV-2.98.apk",
+  "notlar": "Ayarlar › Hakkında'da Sürüm satırına dokununca sürüm notları açılır; her sürümün notu ayrı kutuda gösterilir.",
   "zorunlu": false
 }
