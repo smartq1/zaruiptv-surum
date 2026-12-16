@@ -1,7 +1,7 @@
 {
-  "surumKodu": 104,
-  "surumAdi": "3.02",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.02/ZaruIPTV-3.02.apk",
-  "notlar": "Senin için önerilerinde sürümler tek kartta toplanır. İlerleme çubuğu %25 büyütüldü. Telefon oynatıcı menüsünde tema rengi daha belirgin.",
+  "surumKodu": 105,
+  "surumAdi": "3.03",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.03/ZaruIPTV-3.03.apk",
+  "notlar": "Süper Lig logosu düzeldi. Oynatıcı düğme rengi daha belirgin. Görüntü oranı düzeltmeleri: 21:9 Sinema, 4:3, Uzat.",
   "zorunlu": false
 }
