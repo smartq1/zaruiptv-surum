@@ -1,7 +1,7 @@
 {
-  "surumKodu": 105,
-  "surumAdi": "3.03",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.03/ZaruIPTV-3.03.apk",
-  "notlar": "Süper Lig logosu düzeldi. Oynatıcı düğme rengi daha belirgin. Görüntü oranı düzeltmeleri: 21:9 Sinema, 4:3, Uzat.",
+  "surumKodu": 106,
+  "surumAdi": "3.04",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.04/ZaruIPTV-3.04.apk",
+  "notlar": "Görüntü oranı modları düzeldi, lig logoları pakete gömüldü, Copa del Rey/Coppa Italia/DFB-Pokal maçları düzeltildi.",
   "zorunlu": false
 }
