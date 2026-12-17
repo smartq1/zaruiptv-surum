@@ -1,7 +1,7 @@
 {
-  "surumKodu": 107,
-  "surumAdi": "3.05",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.05/ZaruIPTV-3.05.apk",
-  "notlar": "Altyazı araması ayardaki dile göre yapılır, bulunamazsa İngilizce. İndirildi notu ve oynatıcıda dil kısaltması eklendi.",
+  "surumKodu": 108,
+  "surumAdi": "3.06",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.06/ZaruIPTV-3.06.apk",
+  "notlar": "Güncelleme bildirimi düzenli kontrol edilir, telefonda yeni sürüm kaçmaz. Bildirim penceresi telefona sığar.",
   "zorunlu": false
 }
