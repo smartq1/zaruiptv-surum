@@ -1,7 +1,7 @@
 {
-  "surumKodu": 111,
-  "surumAdi": "3.09",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.09/ZaruIPTV-3.09.apk",
-  "notlar": "Canlı TV'de kanal adı yine kutunun içinde, büyütüldü ve yayın adıyla aynı boyutta.",
+  "surumKodu": 112,
+  "surumAdi": "3.10",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.10/ZaruIPTV-3.10.apk",
+  "notlar": "Güncelleme akışını denemek için yayınlanan küçük sürüm; işlevsel bir değişiklik yok.",
   "zorunlu": false
 }
