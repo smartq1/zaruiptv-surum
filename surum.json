@@ -1,7 +1,7 @@
 {
-  "surumKodu": 110,
-  "surumAdi": "3.08",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.08/ZaruIPTV-3.08.apk",
-  "notlar": "Oran düğmesi her basışta sırayla değişir ve adı ekranın ortasında görünür. Canlı TV'de kanal ve yayın adı aynı boyutta, dikeyde film/dizi adı yarım kalmaz.",
+  "surumKodu": 111,
+  "surumAdi": "3.09",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.09/ZaruIPTV-3.09.apk",
+  "notlar": "Canlı TV'de kanal adı yine kutunun içinde, büyütüldü ve yayın adıyla aynı boyutta.",
   "zorunlu": false
 }
