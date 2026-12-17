@@ -1,7 +1,7 @@
 {
-  "surumKodu": 108,
-  "surumAdi": "3.06",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.06/ZaruIPTV-3.06.apk",
-  "notlar": "Güncelleme bildirimi düzenli kontrol edilir, telefonda yeni sürüm kaçmaz. Bildirim penceresi telefona sığar.",
+  "surumKodu": 109,
+  "surumAdi": "3.07",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.07/ZaruIPTV-3.07.apk",
+  "notlar": "Güncelleme penceresi çıkış sorusuyla aynı görünümde ve Sürüm notları düğmesi var.",
   "zorunlu": false
 }
