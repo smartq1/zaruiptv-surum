@@ -1,7 +1,7 @@
 {
-  "surumKodu": 114,
-  "surumAdi": "3.12",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.12/ZaruIPTV-3.12.apk",
-  "notlar": "İlk kurulum sihirbazı artık her zaman çalışır (eski profil kalmış olsa bile) ve bitmeden ana sayfa açılmaz. QR ile liste eklenince telefon sayfası kurulumu TV'den sürdürmen için yönlendirir.",
+  "surumKodu": 115,
+  "surumAdi": "3.13",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.13/ZaruIPTV-3.13.apk",
+  "notlar": "TV detayında TMDB logo ve afiş; çevrimiçi altyazı penceresinde belirgin odak çerçevesi.",
   "zorunlu": false
 }
