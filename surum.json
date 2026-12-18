@@ -1,7 +1,7 @@
 {
-  "surumKodu": 116,
-  "surumAdi": "3.14",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.14/ZaruIPTV-3.14.apk",
-  "notlar": "TV oynatıcı: çubukta OK duraklatır, tek Baştan Başlat düğmesi; izlenmiş bölümler baştan başlar, dizide sıradaki bölüm önerilir.",
+  "surumKodu": 117,
+  "surumAdi": "3.15",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.15/ZaruIPTV-3.15.apk",
+  "notlar": "Biten bölüm/film izlendi olarak kaydedilir; bitişte odak Baştan Başlat düğmesine gelir.",
   "zorunlu": false
 }
