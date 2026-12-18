@@ -1,7 +1,7 @@
 {
-  "surumKodu": 113,
-  "surumAdi": "3.11",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.11/ZaruIPTV-3.11.apk",
-  "notlar": "TV: kurulum ekranları küçük ekranlara sığdı, eski klavye kaldırıldı, TV her zaman koyu tema, Ayarlar'da Geri önce kategori listesine döner, odak çerçeveleri belirginleşti.",
+  "surumKodu": 114,
+  "surumAdi": "3.12",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.12/ZaruIPTV-3.12.apk",
+  "notlar": "İlk kurulum sihirbazı artık her zaman çalışır (eski profil kalmış olsa bile) ve bitmeden ana sayfa açılmaz. QR ile liste eklenince telefon sayfası kurulumu TV'den sürdürmen için yönlendirir.",
   "zorunlu": false
 }
