@@ -1,7 +1,7 @@
 {
-  "surumKodu": 112,
-  "surumAdi": "3.10",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.10/ZaruIPTV-3.10.apk",
-  "notlar": "Güncelleme akışını denemek için yayınlanan küçük sürüm; işlevsel bir değişiklik yok.",
+  "surumKodu": 113,
+  "surumAdi": "3.11",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.11/ZaruIPTV-3.11.apk",
+  "notlar": "TV: kurulum ekranları küçük ekranlara sığdı, eski klavye kaldırıldı, TV her zaman koyu tema, Ayarlar'da Geri önce kategori listesine döner, odak çerçeveleri belirginleşti.",
   "zorunlu": false
 }
