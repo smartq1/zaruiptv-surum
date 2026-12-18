@@ -1,7 +1,7 @@
 {
-  "surumKodu": 115,
-  "surumAdi": "3.13",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.13/ZaruIPTV-3.13.apk",
-  "notlar": "TV detayında TMDB logo ve afiş; çevrimiçi altyazı penceresinde belirgin odak çerçevesi.",
+  "surumKodu": 116,
+  "surumAdi": "3.14",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.14/ZaruIPTV-3.14.apk",
+  "notlar": "TV oynatıcı: çubukta OK duraklatır, tek Baştan Başlat düğmesi; izlenmiş bölümler baştan başlar, dizide sıradaki bölüm önerilir.",
   "zorunlu": false
 }
