@@ -1,7 +1,7 @@
 {
-  "surumKodu": 117,
-  "surumAdi": "3.15",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.15/ZaruIPTV-3.15.apk",
-  "notlar": "Biten bölüm/film izlendi olarak kaydedilir; bitişte odak Baştan Başlat düğmesine gelir.",
+  "surumKodu": 118,
+  "surumAdi": "3.16",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.16/ZaruIPTV-3.16.apk",
+  "notlar": "Kurulumda profil adı ve avatar telefondan seçilebilir, TV'de durum satırı çıkar. Liste otomatik yenileme düzeltildi.",
   "zorunlu": false
 }
