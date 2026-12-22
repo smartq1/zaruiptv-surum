@@ -1,7 +1,7 @@
 {
-  "surumKodu": 118,
-  "surumAdi": "3.16",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.16/ZaruIPTV-3.16.apk",
-  "notlar": "Kurulumda profil adı ve avatar telefondan seçilebilir, TV'de durum satırı çıkar. Liste otomatik yenileme düzeltildi.",
+  "surumKodu": 119,
+  "surumAdi": "3.17",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.17/ZaruIPTV-3.17.apk",
+  "notlar": "TV kurulumunda klavye ve odak düzeltmeleri: profil adı, kullanıcı adı/şifre, liste formu, rehber ülkesi.",
   "zorunlu": false
 }
