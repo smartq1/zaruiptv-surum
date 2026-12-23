@@ -1,7 +1,7 @@
 {
-  "surumKodu": 122,
-  "surumAdi": "3.20",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.20/ZaruIPTV-3.20.apk",
-  "notlar": "Çevrimiçi altyazı penceresi açılırken hemen kapanma düzeltildi.",
+  "surumKodu": 123,
+  "surumAdi": "3.21",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.21/ZaruIPTV-3.21.apk",
+  "notlar": "Fragman dili uygulama diline göre seçiliyor.",
   "zorunlu": false
 }
