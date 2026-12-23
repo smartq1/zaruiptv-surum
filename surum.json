@@ -1,7 +1,7 @@
 {
-  "surumKodu": 120,
-  "surumAdi": "3.18",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.18/ZaruIPTV-3.18.apk",
-  "notlar": "TV liste formunda klavye uygulamayı sıkıştırmaz; rehber ülkesi listesinde odak ve seçim düzeltildi.",
+  "surumKodu": 121,
+  "surumAdi": "3.19",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.19/ZaruIPTV-3.19.apk",
+  "notlar": "Çevrimiçi altyazı penceresinde kumanda ve odak düzeltildi.",
   "zorunlu": false
 }
