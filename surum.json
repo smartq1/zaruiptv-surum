@@ -1,7 +1,7 @@
 {
-  "surumKodu": 123,
-  "surumAdi": "3.21",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.21/ZaruIPTV-3.21.apk",
-  "notlar": "Fragman dili uygulama diline göre seçiliyor.",
+  "surumKodu": 124,
+  "surumAdi": "3.22",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.22/ZaruIPTV-3.22.apk",
+  "notlar": "TV'de çevrimiçi altyazı penceresi odağı düzeltildi; profil PIN menüsüne ilk odak eklendi.",
   "zorunlu": false
 }
