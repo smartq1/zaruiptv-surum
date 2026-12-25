@@ -1,7 +1,7 @@
 {
-  "surumKodu": 125,
-  "surumAdi": "3.23",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.23/ZaruIPTV-3.23.apk",
-  "notlar": "Çevrimiçi altyazı listesinde odak kaçması düzeltildi.",
+  "surumKodu": 126,
+  "surumAdi": "3.24",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.24/ZaruIPTV-3.24.apk",
+  "notlar": "Çevrimiçi altyazı penceresinde odak ve sekme gezintisi düzeltildi.",
   "zorunlu": false
 }
