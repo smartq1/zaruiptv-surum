@@ -1,7 +1,7 @@
 {
-  "surumKodu": 129,
-  "surumAdi": "3.27",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.27/ZaruIPTV-3.27.apk",
-  "notlar": "Telefonda sarma önizlemesi kaldırıldı; sıradaki bölüm paneli yeni tasarım, büyük geri sayım.",
+  "surumKodu": 130,
+  "surumAdi": "3.28",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.28/ZaruIPTV-3.28.apk",
+  "notlar": "Sıradaki bölüm paneli temanın vurgu rengini kullanıyor.",
   "zorunlu": false
 }
