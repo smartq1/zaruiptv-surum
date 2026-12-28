@@ -1,7 +1,7 @@
 {
-  "surumKodu": 127,
-  "surumAdi": "3.25",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.25/ZaruIPTV-3.25.apk",
-  "notlar": "Telefonda sıradaki bölüm paneli düğmeleri dokunuşla çalışıyor.",
+  "surumKodu": 128,
+  "surumAdi": "3.26",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.26/ZaruIPTV-3.26.apk",
+  "notlar": "Yeni ayar: sonraki bölüm paneli bitime ne kadar kala çıksın.",
   "zorunlu": false
 }
