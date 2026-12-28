@@ -1,7 +1,7 @@
 {
-  "surumKodu": 128,
-  "surumAdi": "3.26",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.26/ZaruIPTV-3.26.apk",
-  "notlar": "Yeni ayar: sonraki bölüm paneli bitime ne kadar kala çıksın.",
+  "surumKodu": 129,
+  "surumAdi": "3.27",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.27/ZaruIPTV-3.27.apk",
+  "notlar": "Telefonda sarma önizlemesi kaldırıldı; sıradaki bölüm paneli yeni tasarım, büyük geri sayım.",
   "zorunlu": false
 }
