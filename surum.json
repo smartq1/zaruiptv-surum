@@ -1,7 +1,7 @@
 {
-  "surumKodu": 126,
-  "surumAdi": "3.24",
-  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.24/ZaruIPTV-3.24.apk",
-  "notlar": "Çevrimiçi altyazı penceresinde odak ve sekme gezintisi düzeltildi.",
+  "surumKodu": 127,
+  "surumAdi": "3.25",
+  "apk": "https://github.com/smartq1/zaruiptv-surum/releases/download/v3.25/ZaruIPTV-3.25.apk",
+  "notlar": "Telefonda sıradaki bölüm paneli düğmeleri dokunuşla çalışıyor.",
   "zorunlu": false
 }
